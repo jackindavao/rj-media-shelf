@@ -1,6 +1,17 @@
 # Project decisions
 
-Last updated: 2026-11-26
+Last updated: 2026-11-29
+
+## Module 22 calibration
+
+Keep 12 pages and three new pages as the ordinary session size. The family
+already has time for successful new reading and enjoyable recall. If RJ
+repeatedly asks to keep going, try an optional fourth page before changing
+the module length, sentence density, or difficulty.
+
+Reuse the palace music room and show only one harp comparison: a long string
+gives a lower note than a short one on this harp. Keep actor-marker
+explanations in the adult guides and use a familiar verb in the story.
 
 ## Module 21 calibration
 

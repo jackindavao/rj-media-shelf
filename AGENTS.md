@@ -65,8 +65,10 @@ These instructions apply to the entire repository. Read `CODEX_CONTEXT.md`,
 - Use original watercolor-and-colored-pencil storybook illustrations. Avoid
   film-specific likenesses, text embedded in images, watermarks, duplicate
   characters, and unexplained visual discontinuities.
-- Dorothy wears a single unbraided brown ponytail with a blue ribbon in Module
-  21 at RJ's request; keep her recognizable face and silver shoes.
+- Dorothy wears a single unbraided brown ponytail with a blue ribbon from
+  Module 21 onward at RJ's request; keep her recognizable face and silver shoes.
+- Dorothy's own pale pink kitten joins in Module 22; its violet ribbon
+  distinguishes it from Ozma's rose-pink kitten.
 - Do not rely on generated illustrations as diagrams for precise procedures.
   Verify essential visual clues against the finished art; use an accurate
   diagram or recommend an adult demonstration when needed.

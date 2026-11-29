@@ -1,6 +1,6 @@
 # RJ's Media Shelf project context
 
-Last updated: 2026-11-26
+Last updated: 2026-11-29
 
 ## Project family
 
@@ -1005,6 +1005,24 @@ Title: *Dorothy, Trot, at ang Parisukat na Buhol*
   ball. Trot, Captain Bill, and both birds return. Dorothy keeps the violet
   dress and uses a single brown ponytail tied with a blue ribbon. Save Glinda
   as a welcome option for a later story.
+
+## Module 21 feedback and Module 22
+
+- RJ understood the sound clues, the two birds' roles, and the distinction
+  between `gumugulong` and `gumulong`. End questions were readily answerable.
+  The brief VocDog review let her read three pages without stops; first-round
+  success is evidence of reading readiness, not necessarily long-term recall.
+- Current rhythm: about five minutes on the current module's earlier pages,
+  under five on preview, six or seven on new pages and retelling, and the
+  remaining twelve to fifteen on card review from a chosen earlier story.
+  Keep the 12-page format; try one optional bonus page only if RJ asks for
+  more and older-story review is not repeatedly squeezed out.
+- RJ wants to keep Dorothy's ponytail. Module 22 revisits the palace music
+  room with Polychrome, Tik-Tok, and Ozma. Dorothy tries the harp and meets
+  her own pale pink kitten, distinct from Ozma's by a violet ribbon.
+- The adult asked who does the action in `sinalubong sila ni Ozma`. Modules
+  21 and 22 guides now distinguish the doer from the `ang`-group participant
+  by using the verb pattern and markers together, not English word order.
 
 ## Private textbook-guide experiment
 

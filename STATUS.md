@@ -1,6 +1,6 @@
 # Current project status
 
-Last updated: 2026-11-26
+Last updated: 2026-11-29
 
 ## Restart point
 
@@ -460,8 +460,14 @@ Module 21, *Dorothy at ang Munting Tunog sa Palasyo*, is live as a
 and 48 page questions. Local HTTP, references, and tablet layout were checked.
 The live library, reader, guide, curtain illustration, and revised Module 20
 guide returned HTTP 200 on November 26, 2026. The ignored offline folder and
-ZIP include Modules 0–21. After RJ reads Module 21, use her response to the
-palace, ponytail, sound clues, and vocabulary load to calibrate Module 22.
+ZIP include Modules 0–21 as of that release.
+
+Module 22, *Dorothy at ang Dalawang Tunog ng Alpa*, returns to the palace
+with Polychrome, Tik-Tok, and Dorothy’s own pink kitten. Local checks confirmed
+12 pages, 264 running words, seven illustrations, 48 page questions, and six
+end questions. The Module 21 and 22 guides explain how to find the doer in
+`sinalubong sila ni Ozma`. After RJ reads Module 22, use her response to the
+harp sequence, grammar note, kitten, and session length to calibrate Module 23.
 
 Other substantive inputs remain RJ's response to Video Edition 2 and the
 family's actual first-visit Roblox checks. Do not describe a Roblox experience
