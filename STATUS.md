@@ -20,6 +20,7 @@ Last updated: 2026-11-29
 - Module 19 publication commit: `466c68d`
 - Module 20 publication commit: `5b67c7d`
 - Module 21 publication commit: `4d2b780`
+- Module 22 publication commit: `9be3161`
 - Current video shelf: <https://jackindavao.github.io/rj-media-shelf/>
 - Archived Video Edition 1:
   <https://jackindavao.github.io/rj-media-shelf/videos/edition-01/>
@@ -466,7 +467,10 @@ Module 22, *Dorothy at ang Dalawang Tunog ng Alpa*, returns to the palace
 with Polychrome, Tik-Tok, and Dorothy’s own pink kitten. Local checks confirmed
 12 pages, 264 running words, seven illustrations, 48 page questions, and six
 end questions. The Module 21 and 22 guides explain how to find the doer in
-`sinalubong sila ni Ozma`. After RJ reads Module 22, use her response to the
+`sinalubong sila ni Ozma`. The library, Module 22 reader and guide, revised
+Module 21 guide, and closing illustration returned HTTP 200 on November 29.
+The refreshed offline ZIP contains Modules 0–22.
+After RJ reads Module 22, use her response to the
 harp sequence, grammar note, kitten, and session length to calibrate Module 23.
 
 Other substantive inputs remain RJ's response to Video Edition 2 and the
