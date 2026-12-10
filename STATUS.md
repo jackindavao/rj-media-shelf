@@ -21,6 +21,7 @@ Last updated: 2026-11-29
 - Module 20 publication commit: `5b67c7d`
 - Module 21 publication commit: `4d2b780`
 - Module 22 publication commit: `9be3161`
+- Module 23 publication commit: `6d72bec`
 - Current video shelf: <https://jackindavao.github.io/rj-media-shelf/>
 - Archived Video Edition 1:
   <https://jackindavao.github.io/rj-media-shelf/videos/edition-01/>
@@ -492,6 +493,9 @@ Module 23, *Dorothy at ang Aklat ni Glinda*, introduces Strawberry by name and
 follows the Great Book of Records to the first clue about Billina's basket.
 Local checks covered 12 pages, 261 words, seven illustrations, six end
 questions, 48 page questions, all local links, and tablet-width rendering.
+The live library, Module 23 reader and guide, and Billina illustration
+returned HTTP 200 on December 10, 2026. The updated single-file offline copy
+also rendered Module 23 directly from disk at tablet width.
 After reading, use the family's observations to calibrate the Billina story.
 
 Other substantive inputs remain RJ's response to Video Edition 2 and the
