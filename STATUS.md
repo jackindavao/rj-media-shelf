@@ -456,6 +456,24 @@ Last updated: 2026-11-29
 
 ## Immediate next step
 
+### Single-file offline tablet library (December 4, 2026)
+
+The existing folder and ZIP contain all artwork, but Chrome on the tablet
+opens the index through Android's `content://` handoff and fails to open
+neighboring files. Direct `file://` access also did not work there.
+`offline/RJ-Filipino-Reading-Library/Module-22-Offline-Pilot.html` packages
+the reader, all seven illustrations, and adult guide in one HTML file with
+no scripts or local file dependencies. The user confirmed it works on the
+tablet. The full version is now
+`offline/RJ-Filipino-Reading-Library/RJ-Filipino-Reading-Library-Offline.html`.
+It now includes 24 readers, 24 guides, and 168 distinct story illustrations
+through Module 23 (December 10 update).
+All in-file link targets were checked; the library, oldest and newest
+readers, and newest guide rendered directly from disk at tablet width on
+Windows. The full file still awaits a tablet check after syncing. Regenerate
+with `offline/build-single-file-library.ps1`; the site and original ZIP are
+unchanged.
+
 Module 21, *Dorothy at ang Munting Tunog sa Palasyo*, is live as a
 12-page, 265-word palace adventure with seven illustrations, six end questions,
 and 48 page questions. Local HTTP, references, and tablet layout were checked.
@@ -470,8 +488,11 @@ end questions. The Module 21 and 22 guides explain how to find the doer in
 `sinalubong sila ni Ozma`. The library, Module 22 reader and guide, revised
 Module 21 guide, and closing illustration returned HTTP 200 on November 29.
 The refreshed offline ZIP contains Modules 0–22.
-After RJ reads Module 22, use her response to the
-harp sequence, grammar note, kitten, and session length to calibrate Module 23.
+Module 23, *Dorothy at ang Aklat ni Glinda*, introduces Strawberry by name and
+follows the Great Book of Records to the first clue about Billina's basket.
+Local checks covered 12 pages, 261 words, seven illustrations, six end
+questions, 48 page questions, all local links, and tablet-width rendering.
+After reading, use the family's observations to calibrate the Billina story.
 
 Other substantive inputs remain RJ's response to Video Edition 2 and the
 family's actual first-visit Roblox checks. Do not describe a Roblox experience

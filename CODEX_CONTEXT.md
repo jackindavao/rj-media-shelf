@@ -1024,6 +1024,19 @@ Title: *Dorothy, Trot, at ang Parisukat na Buhol*
   21 and 22 guides now distinguish the doer from the `ang`-group participant
   by using the verb pattern and markers together, not English word order.
 
+## Module 22 feedback and Module 23
+
+- RJ understood the harp sequence and the doer in the opening welcome.
+  The quick vocabulary preview still works. Keep three-page batches
+  optional and let the family resume from a one-sentence recap after gaps.
+- Dorothy's violet-ribbon kitten is now Strawberry, named by RJ. Glinda
+  has red-gold hair, blue eyes, and an unjeweled cream and rose-red gown.
+  Her southern castle uses ivory marble and rose-red accents.
+- Chapter 23 establishes that the Book records events as they happen;
+  it is not a forecast. It reports Billina's basket of eggs rolling to
+  the mouth of a cave. Ruggedo is only Dorothy's guess, not a culprit.
+  A visit to Billina is the open thread for Module 24.
+
 ## Private textbook-guide experiment
 
 The first textbook comparison is complete and remains private. The user placed
