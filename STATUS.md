@@ -467,8 +467,8 @@ the reader, all seven illustrations, and adult guide in one HTML file with
 no scripts or local file dependencies. The user confirmed it works on the
 tablet. The full version is now
 `offline/RJ-Filipino-Reading-Library/RJ-Filipino-Reading-Library-Offline.html`.
-It now includes 24 readers, 24 guides, and 168 distinct story illustrations
-through Module 23 (December 10 update).
+It now includes 25 readers, 25 guides, and 175 distinct story illustrations
+through Module 24.
 All in-file link targets were checked; the library, oldest and newest
 readers, and newest guide rendered directly from disk at tablet width on
 Windows. The full file still awaits a tablet check after syncing. Regenerate
@@ -496,7 +496,12 @@ questions, 48 page questions, all local links, and tablet-width rendering.
 The live library, Module 23 reader and guide, and Billina illustration
 returned HTTP 200 on December 10, 2026. The updated single-file offline copy
 also rendered Module 23 directly from disk at tablet width.
-After reading, use the family's observations to calibrate the Billina story.
+
+Module 24, *Strawberry at ang Tinig sa Kuweba*, completes the Billina
+adventure in 264 words, 12 pages, seven illustrations, 48 card questions
+and six end questions. Next: collect feedback on the two clues, the
+kitten’s part in the discovery, and resuming after interruptions before
+planning Module 25.
 
 Other substantive inputs remain RJ's response to Video Edition 2 and the
 family's actual first-visit Roblox checks. Do not describe a Roblox experience

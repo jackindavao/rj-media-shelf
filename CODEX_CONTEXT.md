@@ -1037,6 +1037,16 @@ Title: *Dorothy, Trot, at ang Parisukat na Buhol*
   the mouth of a cave. Ruggedo is only Dorothy's guess, not a culprit.
   A visit to Billina is the open thread for Module 24.
 
+## Module 23 feedback and Module 24
+
+RJ distinguished the record from the guess. After several days away, a
+VocDog refresher and rereading the nine completed pages worked better than
+assuming a recap would be enough. Allow that time. The family welcomes
+original extensions of Oz. In Module 24, Billina counts all her eggs and
+Strawberry reveals the blue stripe on Ruggedo’s own missing white stone.
+Ruggedo (red cap, green coat, curly white beard) ends up with a kitten on
+his lap. The basket mystery is resolved; no fixed sequel is required.
+
 ## Private textbook-guide experiment
 
 The first textbook comparison is complete and remains private. The user placed
