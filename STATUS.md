@@ -22,6 +22,7 @@ Last updated: 2026-11-29
 - Module 21 publication commit: `4d2b780`
 - Module 22 publication commit: `9be3161`
 - Module 23 publication commit: `6d72bec`
+- Module 24 publication commit: `2297ffa`
 - Current video shelf: <https://jackindavao.github.io/rj-media-shelf/>
 - Archived Video Edition 1:
   <https://jackindavao.github.io/rj-media-shelf/videos/edition-01/>
@@ -467,8 +468,8 @@ the reader, all seven illustrations, and adult guide in one HTML file with
 no scripts or local file dependencies. The user confirmed it works on the
 tablet. The full version is now
 `offline/RJ-Filipino-Reading-Library/RJ-Filipino-Reading-Library-Offline.html`.
-It now includes 25 readers, 25 guides, and 175 distinct story illustrations
-through Module 24.
+It now includes 26 readers, 26 guides, and 182 distinct story illustrations
+through Module 25.
 All in-file link targets were checked; the library, oldest and newest
 readers, and newest guide rendered directly from disk at tablet width on
 Windows. The full file still awaits a tablet check after syncing. Regenerate
@@ -499,9 +500,13 @@ also rendered Module 23 directly from disk at tablet width.
 
 Module 24, *Strawberry at ang Tinig sa Kuweba*, completes the Billina
 adventure in 264 words, 12 pages, seven illustrations, 48 card questions
-and six end questions. Next: collect feedback on the two clues, the
-kitten’s part in the discovery, and resuming after interruptions before
-planning Module 25.
+and six end questions.
+
+Module 25, *Strawberry at ang Alingawngaw*, follows the friends over the
+hill to an echo and a picnic. 12 pages, 265 words, seven illustrations,
+48 page questions and six end questions. Use both vocabulary files in
+TagaDog/Sources for calibration. Next: await the family’s feedback on
+the changed reply, direction of the sound and reading rhythm for Module 26.
 
 Other substantive inputs remain RJ's response to Video Edition 2 and the
 family's actual first-visit Roblox checks. Do not describe a Roblox experience

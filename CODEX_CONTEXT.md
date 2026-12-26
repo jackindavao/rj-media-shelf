@@ -1047,6 +1047,20 @@ Strawberry reveals the blue stripe on Ruggedo’s own missing white stone.
 Ruggedo (red cap, green coat, curly white beard) ends up with a kitten on
 his lap. The basket mystery is resolved; no fixed sequel is required.
 
+## Module 24 feedback and Module 25
+
+RJ suspected the white object was not an egg at Billina’s count on page 5.
+The uses of pa, the preview and rereading all worked; the last picture was
+again the favorite. In Module 25 Ruggedo takes the group over the hill.
+An echo repeats their calls until Billina answers from behind them with
+different words. The picnic brings back the beard joke and isa pa.
+
+Use ../TagaDog/Sources/cumulative_vocab.tsv alongside sample_vocab.tsv
+for future calibration, including question wording. The family maintains
+the file; keep it private and read-only. Repeated items can be reminders;
+preserve phrases and distinct inflections. Neither list establishes mastery.
+Four optional two-column preview files are in offline/module-25-vocdog/.
+
 ## Private textbook-guide experiment
 
 The first textbook comparison is complete and remains private. The user placed
