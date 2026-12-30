@@ -103,8 +103,8 @@ The project is a static GitHub Pages library:
 - Module 18 child reader: `filipino/module-18/index.html`
 - Module 18 adult guide: `filipino/module-18/guide.html`
 - Illustrations: `filipino/assets/module-00/` through
-  `filipino/assets/module-25/`
-- Modules 19–25 follow the same `filipino/module-NN/index.html` and
+  `filipino/assets/module-26/`
+- Modules 19–26 follow the same `filipino/module-NN/index.html` and
   `guide.html` pairing. See STATUS.md for the current release.
 
 Live library: <https://jackindavao.github.io/rj-media-shelf/filipino/>
@@ -1062,6 +1062,22 @@ for future calibration, including question wording. The family maintains
 the file; keep it private and read-only. Repeated items can be reminders;
 preserve phrases and distinct inflections. Neither list establishes mastery.
 Four optional two-column preview files are in offline/module-25-vocdog/.
+
+## Module 25 feedback and Module 26
+
+Playing the echo was fun. Both readers found alingawngaw hard to say.
+The kitten’s glances took some figuring out; isa pa was clear. The six
+end questions went quickly. Random card play exposed questions that
+assumed an earlier draw. Guides 24–25 have been revised. Module 26 keeps
+the story level steady but tests a mild stretch on later suits.
+
+RJ wanted the striped stone explained and suggested Tik-Tok and Ojo.
+In this original extension, Ojo painted their river on the stone as a
+keepsake. The two friends used to float leaves with yellow flowers as
+passengers. Ojo wears a blue beret and tunic and has short black curls.
+Ruggedo and Ojo meet again upstream. Keep both vocabulary references;
+the family’s list now includes Module 25. Module 26 previews are local
+in offline/module-26-vocdog/.
 
 ## Private textbook-guide experiment
 

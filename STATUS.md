@@ -471,8 +471,8 @@ the reader, all seven illustrations, and adult guide in one HTML file with
 no scripts or local file dependencies. The user confirmed it works on the
 tablet. The full version is now
 `offline/RJ-Filipino-Reading-Library/RJ-Filipino-Reading-Library-Offline.html`.
-It now includes 26 readers, 26 guides, and 182 distinct story illustrations
-through Module 25.
+It now includes 27 readers, 27 guides, and 189 distinct story illustrations
+through Module 26, including revised Module 24 and 25 card questions.
 All in-file link targets were checked; the library, oldest and newest
 readers, and newest guide rendered directly from disk at tablet width on
 Windows. The full file still awaits a tablet check after syncing. Regenerate
@@ -508,8 +508,12 @@ and six end questions.
 Module 25, *Strawberry at ang Alingawngaw*, follows the friends over the
 hill to an echo and a picnic. 12 pages, 265 words, seven illustrations,
 48 page questions and six end questions. Use both vocabulary files in
-TagaDog/Sources for calibration. Next: await the family’s feedback on
-the changed reply, direction of the sound and reading rhythm for Module 26.
+TagaDog/Sources for calibration.
+
+Module 26, *Ruggedo at ang Ilog sa Bato*, tells the story of Ojo’s gift
+in 264 words and 12 pages, with seven illustrations, 48 standalone cards
+and six end questions. Next: await feedback on the river game and whether
+spades work as the first draw before planning Module 27.
 
 Other substantive inputs remain RJ's response to Video Edition 2 and the
 family's actual first-visit Roblox checks. Do not describe a Roblox experience
