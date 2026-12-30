@@ -1,6 +1,6 @@
 # RJ's Media Shelf project context
 
-Last updated: 2026-11-29
+Last updated: 2026-12-30
 
 ## Project family
 
@@ -103,7 +103,9 @@ The project is a static GitHub Pages library:
 - Module 18 child reader: `filipino/module-18/index.html`
 - Module 18 adult guide: `filipino/module-18/guide.html`
 - Illustrations: `filipino/assets/module-00/` through
-  `filipino/assets/module-18/`
+  `filipino/assets/module-25/`
+- Modules 19–25 follow the same `filipino/module-NN/index.html` and
+  `guide.html` pairing. See STATUS.md for the current release.
 
 Live library: <https://jackindavao.github.io/rj-media-shelf/filipino/>
 

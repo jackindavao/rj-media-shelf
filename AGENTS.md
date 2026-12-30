@@ -119,6 +119,13 @@ These instructions apply to the entire repository. Read `CODEX_CONTEXT.md`,
 
 ## Calibration rules for future modules
 
+- Consult both the original reference and the family’s private
+  `../TagaDog/Sources/cumulative_vocab.tsv` when checking stories and
+  questions. Preserve repetitions and inflections; do not edit or publish it.
+- Check each card question against its page without reading other cards.
+  Supply referents in the question. Use hearts for a quick win and spades
+  for a modest stretch, keeping all four answerable in isolation.
+
 - Do not raise the reading level merely because the preceding module succeeded.
 - Default to 12 story pages, about 250–265 running Filipino words, seven
   illustrations, and six discussion questions unless reader evidence supports a

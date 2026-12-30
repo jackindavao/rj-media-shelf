@@ -1,6 +1,6 @@
 # Current project status
 
-Last updated: 2026-11-29
+Last updated: 2026-12-30
 
 ## Restart point
 
@@ -23,6 +23,9 @@ Last updated: 2026-11-29
 - Module 22 publication commit: `9be3161`
 - Module 23 publication commit: `6d72bec`
 - Module 24 publication commit: `2297ffa`
+- Module 25 publication commit: `661957c`
+- Workspace: open `../RJ.code-workspace` for both projects. MediaDog is
+  the publishing checkout; `../TagaDog/staging/` is not a site to merge.
 - Current video shelf: <https://jackindavao.github.io/rj-media-shelf/>
 - Archived Video Edition 1:
   <https://jackindavao.github.io/rj-media-shelf/videos/edition-01/>

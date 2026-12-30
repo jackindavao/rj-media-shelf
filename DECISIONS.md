@@ -1,6 +1,13 @@
 # Project decisions
 
-Last updated: 2026-11-29
+Last updated: 2026-12-30
+
+## Module 26 calibration
+
+A card selects one question independently. Name the person, place or object
+inside the question when another card would otherwise supply it. Keep quick
+entry questions; raise the challenge with sequence, comparison and evidence
+on later suits, not with harder story prose. Check question-only words too.
 
 ## Module 22 calibration
 
